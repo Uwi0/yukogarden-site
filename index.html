@@ -3,10 +3,142 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Yuko's Garden</title>
+  <title>Yuko's Garden: bangun kebiasaan bareng Yuko</title>
+  <meta name="description" content="Bangun kebiasaan bareng Yuko, kakak virtual yang bangga saat kamu konsisten. Habit, to-do, catatan, dan pomodoro dalam satu aplikasi.">
+  <meta name="theme-color" content="#FBF1D5">
+  <meta property="og:title" content="Yuko's Garden">
+  <meta property="og:description" content="Bangun kebiasaan bareng Yuko, kakak virtual yang bangga saat kamu konsisten.">
+  <meta property="og:image" content="https://yukogarden.app/assets/shots/shot-0.jpg">
+  <meta property="og:url" content="https://yukogarden.app/">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/png" href="assets/icon.png">
+  <link rel="preload" href="assets/fonts/PatrickHand-Regular.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <h1>Yuko's Garden</h1>
-  <p>Bangun kebiasaan bareng Yuko, kakak virtual yang bangga saat kamu konsisten.</p>
+
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="#top">
+        <img src="assets/icon.png" alt="" width="36" height="36">
+        <span>Yuko's Garden</span>
+      </a>
+      <nav aria-label="Navigasi utama">
+        <a href="#fitur">Fitur</a>
+        <a href="#cerita">Cerita</a>
+        <a class="btn btn-small" href="#unduh">Coba beta</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <section class="hero">
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">Beta di Android</p>
+          <h1>Bangun kebiasaan bareng Yuko</h1>
+          <p class="lead">Kakak virtual yang bangga saat kamu konsisten. Habit, to-do, catatan, dan pomodoro dalam satu meja belajar yang hangat.</p>
+          <div class="hero-actions">
+            <a class="btn" href="https://play.google.com/store/apps/details?id=com.kakapo.yukoapp.beta">Coba di Google Play</a>
+            <a class="btn btn-ghost" href="#fitur">Lihat fiturnya</a>
+          </div>
+        </div>
+        <div class="hero-art">
+          <div class="bubble">Halo, Adik! Hari ini kita ngapain?</div>
+          <img src="assets/yuko.png" alt="Yuko tersenyum dengan tangan di dada" width="637" height="900">
+        </div>
+      </div>
+    </section>
+
+    <section class="intro">
+      <div class="wrap intro-inner">
+        <img class="phone" src="assets/shots/shot-0.jpg" alt="Meja belajar Yuko's Garden dengan papan to-do, timer fokus, dan Yuko menyapa" width="563" height="1000" loading="lazy">
+        <div>
+          <h2>Meja belajarmu, dengan Yuko di sampingmu</h2>
+          <p>Yuko's Garden bukan sekadar daftar tugas. Setiap hal yang kamu selesaikan membuat hubunganmu dengan Yuko makin dekat. Dia ingat kebiasaanmu, ikut senang saat kamu konsisten, dan menyemangati saat kamu sedang capek.</p>
+          <p>Yuko tidak marah kalau kamu bolos sehari. Yang penting, jangan bolos dua kali berturut-turut.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="fitur" class="features">
+      <div class="wrap">
+        <h2 class="center">Semua yang kamu butuhkan, di satu tempat</h2>
+
+        <article class="feature f-habit">
+          <div class="feature-copy">
+            <span class="tag">Habit</span>
+            <h3>Kakak yang menyemangatimu</h3>
+            <p>Bangun kebiasaan baik dan kurangi kebiasaan buruk. Streak-nya manusiawi: kamu boleh ambil hari libur, dan Yuko memperhatikan setiap langkah kecilmu.</p>
+          </div>
+          <img class="phone" src="assets/shots/shot-1.jpg" alt="Daftar habit dengan streak mingguan dan Yuko memberi semangat" width="563" height="1000" loading="lazy">
+        </article>
+
+        <article class="feature f-todo reverse">
+          <div class="feature-copy">
+            <span class="tag">To-do</span>
+            <h3>Rencanakan harimu bersama</h3>
+            <p>Tulis tugasmu seperti catatan di kertas: tenggat, prioritas, dan rasa puas saat mencentangnya.</p>
+          </div>
+          <img class="phone" src="assets/shots/shot-2.jpg" alt="Papan to-do bergaya kertas dengan tenggat dan prioritas" width="563" height="1000" loading="lazy">
+        </article>
+
+        <article class="feature f-focus">
+          <div class="feature-copy">
+            <span class="tag">Pomodoro</span>
+            <h3>Fokus bareng, satu sesi demi satu sesi</h3>
+            <p>Yuko ikut belajar di kamarnya selama timer berjalan. Lihat statistik fokusmu per hari, minggu, bulan, dan tahun.</p>
+          </div>
+          <img class="phone" src="assets/shots/shot-3.jpg" alt="Timer pomodoro dengan Yuko belajar di kamarnya" width="563" height="1000" loading="lazy">
+        </article>
+
+        <article class="feature f-notes reverse">
+          <div class="feature-copy">
+            <span class="tag">Catatan</span>
+            <h3>Simpan pikiranmu di atas kertas</h3>
+            <p>Ide, rangkuman kuliah, atau hal kecil yang bikin kamu tersenyum hari ini. Semuanya tersimpan rapi.</p>
+          </div>
+          <img class="phone" src="assets/shots/shot-4.jpg" alt="Catatan bergaya kertas dengan pin warna-warni" width="563" height="1000" loading="lazy">
+        </article>
+
+        <article class="feature f-stats">
+          <div class="feature-copy">
+            <span class="tag">Hari bersama Yuko</span>
+            <h3>Dia memperhatikan setiap langkahmu</h3>
+            <p>Kalender bulanan dan tahunan menunjukkan hari-hari kamu konsisten, hari libur, dan rekor terbaikmu.</p>
+          </div>
+          <img class="phone" src="assets/shots/shot-5.jpg" alt="Kalender streak bulanan dengan rekor terbaik" width="563" height="1000" loading="lazy">
+        </article>
+      </div>
+    </section>
+
+    <section id="cerita" class="story">
+      <div class="wrap story-inner">
+        <h2>Dibuat oleh developer solo dari Indonesia</h2>
+        <p>Yuko's Garden lahir dari keinginan sederhana: aplikasi produktivitas yang terasa seperti ditemani, bukan diawasi. Semua bagiannya, dari aplikasi Android dan iOS sampai server dan kamar Yuko, dikerjakan oleh satu orang.</p>
+        <p>Aplikasi ini masih beta, jadi masukanmu sangat berarti.</p>
+      </div>
+    </section>
+
+    <section id="unduh" class="cta">
+      <div class="wrap cta-inner">
+        <h2>Siap mulai bareng Yuko?</h2>
+        <p>Gratis di Android. Versi iOS sedang disiapkan.</p>
+        <a class="btn btn-large" href="https://play.google.com/store/apps/details?id=com.kakapo.yukoapp.beta">Coba beta di Google Play</a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <p>&copy; 2026 Yuko's Garden</p>
+      <nav aria-label="Tautan footer">
+        <a href="https://github.com/Uwi0">GitHub</a>
+      </nav>
+    </div>
+  </footer>
+
 </body>
 </html>
