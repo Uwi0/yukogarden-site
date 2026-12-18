@@ -218,6 +218,36 @@ a { color: var(--honey-dark); }
 .footer p { margin: 0; }
 .footer nav { display: flex; gap: 1.2rem; }
 
+.doc { max-width: 760px; padding: 3rem 0 4rem; }
+.doc h1 { margin-bottom: 0.2em; }
+.doc h2 { font-size: clamp(1.6rem, 3vw, 2rem); margin-top: 2rem; }
+.doc h3 { font-size: 1.4rem; margin-top: 1.4rem; color: var(--text); }
+.doc ul { padding-left: 1.3rem; margin: 0 0 1em; }
+.doc li { margin-bottom: 0.5em; }
+.doc-meta { color: var(--text-soft); font-size: 0.95rem; }
+.doc > article { scroll-margin-top: 100px; }
+.doc #en { display: none; }
+.doc:has(#en:target) #en { display: block; }
+.doc:has(#en:target) #id { display: none; }
+
+.nav .lang-toggle {
+  gap: 0;
+  border: 1.5px solid var(--honey-stroke);
+  border-radius: 999px;
+  overflow: hidden;
+  background: var(--paper);
+}
+.nav .lang-toggle a.lang {
+  display: inline-block;
+  padding: 0.35em 1em;
+  font-weight: 700;
+  font-size: 0.9rem;
+  color: var(--honey-ink);
+}
+.nav .lang-toggle a.lang:hover { background: var(--honey-light); }
+body:not(:has(#en:target)) .lang-id,
+body:has(#en:target) .lang-en { background: var(--honey-dark); color: #fff; }
+
 @media (max-width: 860px) {
   .hero-inner, .intro-inner, .feature, .feature.reverse { grid-template-columns: 1fr; }
   .feature.reverse .feature-copy { order: 0; }
